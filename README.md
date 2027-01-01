@@ -1,6 +1,6 @@
-# Cadera fuerte
+# Gym fuerte
 
-App web instalable con una tabla de gimnasio adaptada a prótesis total de cadera. Funciona sin conexión y guarda los datos solo en el teléfono.
+App web instalable con un plan de puesta en forma de cuerpo entero adaptado a prótesis total de cadera. Funciona sin conexión y guarda los datos solo en el teléfono.
 
 - `index.html`: la app completa
 - `sw.js`: copia para uso sin conexión
